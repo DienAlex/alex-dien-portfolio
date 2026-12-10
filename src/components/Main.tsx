@@ -62,7 +62,7 @@ function Main() {
           </p>
 
           <a
-            href="https://drive.google.com/file/d/1kR1LyGdTsEK79UtN3-FbALZ-OcsNoMAx/view?usp=sharing"
+            href="https://drive.google.com/file/d/1nT6Spl-zpt0Wo9PFgZvDj4bCt86ubIWU/view?usp=sharing"
             target="_blank"
             rel="noreferrer"
             className="resume-button"
